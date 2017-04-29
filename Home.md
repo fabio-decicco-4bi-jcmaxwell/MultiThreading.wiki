@@ -15,7 +15,7 @@
 
 # Come creare e dichiarare un thread:
 <br>
-* Un programma diventa multithreaded se il singolo thread costruisce e avvia un secondo thread di esecuzione; Ogni thread può attivare (start) un qualsiasi numero di Threads.
+ Un programma diventa multithreaded se il singolo thread costruisce e avvia un secondo thread di esecuzione; Ogni thread può attivare (start) un qualsiasi numero di Threads.
 
 In Java i threads sono oggetti, e vi sono 2 modi per creare un thread:
 <br>
@@ -23,7 +23,7 @@ Implementare l’interfaccia Runnable (e passare questo nel costruttore di un Th
 
 Estendere java.lang.Thread (che implementa Runnable).
 <br>
-**oppure**
+<b>oppure</b>
 <br>
 ## implementare con Runnable, oggetto che può essere eseguito all’interno di un suo thread semplicemente fornendolo come argomento ad un costruttore della classe Thread.
 Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile 
