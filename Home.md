@@ -2,7 +2,7 @@
 ## 
 * cos'è un Thread;
 * come creare e dichiarare un Thread;
-* come eseguire e bloccare un thread;
+* come bloccare un {thread thread.interrupt()};
 * come generare numeri casuali;
 * notazione @Override;
 
@@ -25,6 +25,17 @@ Estendere java.lang.Thread (che implementa Runnable).
 <br>
 <b>oppure</b>
 <br>
-## implementare con Runnable, oggetto che può essere eseguito all’interno di un suo thread semplicemente fornendolo come argomento ad un costruttore della classe Thread.
-Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile 
+ implementare con Runnable, oggetto che può essere eseguito all’interno di un suo thread semplicemente fornendolo come argomento ad un costruttore della classe Thread.
+Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile.
 
+# Come bloccare un thread:
+## per far capire al programma che il thread dovrebbe essere interrotto ho usato thread.interrupt().
+<br>
+inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il thread.
+
+# Generazione numeri casuali:
+## per eseguire la funzione che permettesse la generazione di numeri casuali ho importato java.util.Random
+
+
+# Spiegazione @Override
+## serve per sovrascrivere un metodo già preso da una classe o implementato da un interfaccia
