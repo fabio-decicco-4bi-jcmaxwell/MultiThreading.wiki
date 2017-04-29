@@ -29,13 +29,16 @@ Estendere java.lang.Thread (che implementa Runnable).
 Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile.
 
 # Come bloccare un thread:
+
 ## per far capire al programma che il thread dovrebbe essere interrotto ho usato thread.interrupt().
 <br>
 inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il thread.
 
 # Generazione numeri casuali:
+
 ## per eseguire la funzione che permettesse la generazione di numeri casuali ho importato java.util.Random
 
 
 # Spiegazione @Override
+
 ## serve per sovrascrivere un metodo già preso da una classe o implementato da un interfaccia
