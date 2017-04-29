@@ -13,3 +13,16 @@
 
 * Alcuni si riferiscono ai threads come “processo leggero”, eseguito all’interno di un contesto di un programma completo; utilizza le risorse allocate per il programma e l’ambiente del programma, tuttavia , come un flusso di controllo sequenziale, un thread deve ritagliarsi alcune delle sue risorse all’interno del programma in esecuzione. Esso deve quindi avere il suo stack di esecuzione e un program counter.
 
+# Come creare e dichiarare un thread:
+* Un programma diventa multithreaded se il singolo thread costruisce e avvia un secondo thread di esecuzione; Ogni thread può attivare (start) un qualsiasi numero di Threads.
+
+In Java i threads sono oggetti, e vi sono 2 modi per creare un thread:
+
+Implementare l’interfaccia Runnable (e passare questo nel costruttore di un Thread),
+
+Estendere java.lang.Thread (che implementa Runnable).
+
+****oppure
+## implementare con Runnable, oggetto che può essere eseguito all’interno di un suo thread semplicemente fornendolo come argomento ad un costruttore della classe Thread.
+Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile 
+__per dichiarare invece
