@@ -7,13 +7,14 @@
 * notazione @Override;
 
 # Cosa è un thread:
-## * Un thread è un singolo flusso sequenziale di istruzioni all’interno di un programma.
+<h2>  * Un thread è un singolo flusso sequenziale di istruzioni all’interno di un programma.
 
 * Si possono utilizzare più threads all’interno di un singolo programma; essi eseguiranno allo stesso tempo ma eseguono tasks differenti
 <br>
-* Alcuni si riferiscono ai threads come “processo leggero”, eseguito all’interno di un contesto di un programma completo; utilizza le risorse allocate per il programma e l’ambiente del programma, tuttavia , come un flusso di controllo sequenziale, un thread deve ritagliarsi alcune delle sue risorse all’interno del programma in esecuzione. Esso deve quindi avere il suo stack di esecuzione e un program counter.
+* Alcuni si riferiscono ai threads come “processo leggero”, eseguito all’interno di un contesto di un programma completo; utilizza le risorse allocate per il programma e l’ambiente del programma, tuttavia , come un flusso di controllo sequenziale, un thread deve ritagliarsi alcune delle sue risorse all’interno del programma in esecuzione. Esso deve quindi avere il suo stack di esecuzione e un program counter.</h2>
 
 # Come creare e dichiarare un thread:
+<h2> 
 <br>
  Un programma diventa multithreaded se il singolo thread costruisce e avvia un secondo thread di esecuzione; Ogni thread può attivare (start) un qualsiasi numero di Threads.
 
@@ -26,7 +27,7 @@ Estendere java.lang.Thread (che implementa Runnable).
 <b>oppure</b>
 <br>
  implementare con Runnable, oggetto che può essere eseguito all’interno di un suo thread semplicemente fornendolo come argomento ad un costruttore della classe Thread.
-Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile.
+Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile.</h2>
 
 # Come bloccare un thread:
 
