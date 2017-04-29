@@ -30,15 +30,15 @@ Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo ru
 
 # Come bloccare un thread:
 
-## per far capire al programma che il thread dovrebbe essere interrotto ho usato thread.interrupt().
+<h2>per far capire al programma che il thread dovrebbe essere interrotto ho usato thread.interrupt().
 <br>
-inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il thread.
+inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il thread.</h2>
 
 # Generazione numeri casuali:
 
-## per eseguire la funzione che permettesse la generazione di numeri casuali ho importato java.util.Random
+<h2> per eseguire la funzione che permettesse la generazione di numeri casuali ho importato java.util.Random</h2>
 
 
 # Spiegazione @Override
 
-## serve per sovrascrivere un metodo già preso da una classe o implementato da un interfaccia
+<h2>serve per sovrascrivere un metodo già preso da una classe o implementato da un interfaccia</h2>
