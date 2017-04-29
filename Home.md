@@ -22,7 +22,8 @@ Implementare l’interfaccia Runnable (e passare questo nel costruttore di un Th
 
 Estendere java.lang.Thread (che implementa Runnable).
 
-****oppure
+**oppure**
 ## implementare con Runnable, oggetto che può essere eseguito all’interno di un suo thread semplicemente fornendolo come argomento ad un costruttore della classe Thread.
 Quando viene implementata l’interfaccia Runnable, si deve fornire il metodo run() (l’unico) per indicare il lavoro da svolgere; tale metodo solitamente ha natura privata, ma essendo parte di un’interfaccia è di fatto pubblico, e questo potrebbe non essere accettabile 
-__per dichiarare invece
+_per dichiarare invece_
+Abbiamo usato il seguente codice 
