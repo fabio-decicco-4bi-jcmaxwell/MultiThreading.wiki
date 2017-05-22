@@ -43,3 +43,7 @@ inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il
 # Spiegazione @Override
 
 <h2>serve per sovrascrivere un metodo già preso da una classe o implementato da un interfaccia</h2>
+
+# synchronized
+ <h2>un thread alla volta può eseguire il codice e modificare le variabili interne alla classe, grazie a ciò quindi non si creano collisioni.</h2>
+
