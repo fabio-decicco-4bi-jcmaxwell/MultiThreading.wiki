@@ -47,3 +47,5 @@ inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il
 # synchronized
  <h2>un thread alla volta può eseguire il codice e modificare le variabili interne alla classe, grazie a ciò quindi non si creano collisioni.</h2>
 
+# monitor
+<h2>Il monitor nasce per gestire correttamente l'accesso alle risorse condivise senza disguidi.</h2>
