@@ -51,8 +51,7 @@ inoltre ho usato anche timeUnit.MILLISECONDS.sleep() che ferma temporanemente il
 <h2>Il monitor nasce per gestire correttamente l'accesso alle risorse condivise senza disguidi.</h2>
 
 ![](https://github.com/fabio-decicco-4bi-jcmaxwell/MultiThreading/blob/master/Foto1.JPG)
-<br>
-<h2></h2>
+<h2>i threads grazie a synchronized non vanno in conflitto</h2>
+
 ![](https://github.com/fabio-decicco-4bi-jcmaxwell/MultiThreading/blob/master/Foto2.JPG)
-<br>
-<h2></h2>
+<h2>i threads senza il metodo synchronized vanno in conflitto e non riescono a calcolare il risultato </h2>
